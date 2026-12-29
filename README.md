@@ -1,17 +1,33 @@
 # Liran Moyal
 
-I work on AI infrastructure: GPUs, OpenShift AI and the observability that tells you who is using what.
+> Every GPU has an owner. I find out who.
 
-## What I'm building
+**Now:** shipping [ai-infra-dashboard](https://github.com/liranmoyal/ai-infra-dashboard) as an AI agent skill, and writing [From Silicon to Token](https://silicontotoken.web.app/).
 
-**[ai-infra-dashboard](https://github.com/liranmoyal/ai-infra-dashboard)** is open-source GPU accounting for OpenShift AI and Kubernetes. It shows which team holds each GPU, how busy it is, and how many GPU-hours each client used. It runs on Prometheus and Grafana, with alerts and runbooks, and it installs from Helm or a single script, air-gapped included.
+## `$ whoami`
 
-You can also run it from an AI agent: `npx skills add liranmoyal/ai-infra-dashboard`, then ask your agent to set up GPU usage monitoring on your cluster.
+- 🏗️ AI Infrastructure Architect · 12+ years in Linux, Kubernetes and enterprise infrastructure
+- ⚡ Design GPU platforms end to end: DGX/HGX compute, RDMA/RoCE fabrics, OpenShift AI, distributed vLLM
+- 🔒 Built for air-gapped, security-critical environments, from discovery workshop to production standard
+- 🧵 Multi-node vLLM over RoCE (tensor × pipeline parallel), KV-cache offload with llm-d and LMCache
+- 📐 Set upgrade and multi-tenant isolation standards for 1,500+ servers; designed for a 20× traffic surge
 
-## Writing
+## `$ ls ~/projects`
 
-**[From Silicon to Token](https://silicontotoken.web.app/)** is a field guide to AI infrastructure.
+**[ai-infra-dashboard](https://github.com/liranmoyal/ai-infra-dashboard)**: who holds each GPU, how busy it is, and GPU-hours per team for 180 days. Prometheus + Grafana, 74 alerts with runbooks, air-gapped ready.
 
-## Topics
+```bash
+npx skills add liranmoyal/ai-infra-dashboard   # then ask your agent: "which team holds idle GPUs?"
+```
 
-GPU monitoring and chargeback · OpenShift AI · Kubernetes · Prometheus and Grafana · vLLM and llm-d serving · Kueue
+**[From Silicon to Token](https://silicontotoken.web.app/)**: a field guide to AI infrastructure, from GPU hardware to LLM serving.
+
+## `$ stack`
+
+`OpenShift AI` `Kubernetes` `NVIDIA DGX/HGX` `GPU Operator` `DCGM` `vLLM` `llm-d` `LMCache` `RDMA/RoCE` `NCCL` `Prometheus` `Grafana` `Kueue` `Argo CD`
+
+## `$ ping`
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/liran-moyal)
+- 📖 [silicontotoken.web.app](https://silicontotoken.web.app/)
+- 🐛 GPU accounting questions or ideas: [open an issue](https://github.com/liranmoyal/ai-infra-dashboard/issues)
